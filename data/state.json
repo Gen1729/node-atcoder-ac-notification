@@ -1,9 +1,9 @@
 {
   "lastChecked": {
-    "caz37OwO": 1794659463,
-    "jet0312": 1796042683,
+    "caz37OwO": 1796042626,
+    "jet0312": 1796083521,
     "TOMATO10": 1795868769,
-    "toka0428": 1795874741
+    "toka0428": 1796063475
   },
   "solvedProblems": {
     "caz37OwO:arc189_c": true,
@@ -2899,6 +2899,19 @@
     "toka0428:abc486_f": true,
     "jet0312:awc0211_a": true,
     "jet0312:awc0211_b": true,
-    "jet0312:awc0211_c": true
+    "jet0312:awc0211_c": true,
+    "caz37OwO:joi2027_yo2_a": true,
+    "caz37OwO:joi2027_yo2_b": true,
+    "caz37OwO:joi2027_yo2_c": true,
+    "caz37OwO:joi2027_yo2_d": true,
+    "caz37OwO:joi2027_yo2_e": true,
+    "toka0428:agc007_b": true,
+    "toka0428:agc010_b": true,
+    "toka0428:agc013_c": true,
+    "jet0312:awc0211_d": true,
+    "jet0312:awc0211_e": true,
+    "jet0312:awc0208_a": true,
+    "jet0312:awc0208_b": true,
+    "jet0312:awc0208_c": true
   }
 }
