@@ -1,9 +1,9 @@
 {
   "lastChecked": {
     "caz37OwO": 1796042626,
-    "jet0312": 1796399702,
+    "jet0312": 1796645571,
     "TOMATO10": 1796476984,
-    "toka0428": 1796618782
+    "toka0428": 1796625410
   },
   "solvedProblems": {
     "caz37OwO:arc189_c": true,
@@ -2962,6 +2962,16 @@
     "toka0428:abc487_e": true,
     "toka0428:abc487_f": true,
     "toka0428:arc124_d": true,
-    "toka0428:dp_v": true
+    "toka0428:dp_v": true,
+    "toka0428:abc222_f": true,
+    "toka0428:abc220_f": true,
+    "toka0428:abc401_f": true,
+    "jet0312:awc0214_a": true,
+    "jet0312:awc0214_b": true,
+    "jet0312:awc0214_c": true,
+    "jet0312:awc0214_d": true,
+    "jet0312:awc0216_a": true,
+    "jet0312:awc0216_b": true,
+    "jet0312:awc0216_c": true
   }
 }
