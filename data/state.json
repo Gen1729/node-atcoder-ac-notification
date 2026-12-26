@@ -1,9 +1,9 @@
 {
   "lastChecked": {
-    "caz37OwO": 1798191179,
-    "jet0312": 1798213646,
-    "TOMATO10": 1797080967,
-    "toka0428": 1798121288
+    "caz37OwO": 1798292364,
+    "jet0312": 1798288370,
+    "TOMATO10": 1798290406,
+    "toka0428": 1798293895
   },
   "solvedProblems": {
     "caz37OwO:arc189_c": true,
@@ -3148,6 +3148,25 @@
     "jet0312:awc0228_d": true,
     "jet0312:awc0229_a": true,
     "jet0312:awc0229_b": true,
-    "jet0312:awc0229_c": true
+    "jet0312:awc0229_c": true,
+    "TOMATO10:abc490_a": true,
+    "TOMATO10:abc490_b": true,
+    "TOMATO10:abc490_c": true,
+    "TOMATO10:abc490_d": true,
+    "TOMATO10:abc490_e": true,
+    "caz37OwO:abc490_a": true,
+    "caz37OwO:abc490_b": true,
+    "caz37OwO:abc490_d": true,
+    "caz37OwO:abc490_c": true,
+    "caz37OwO:abc490_f": true,
+    "caz37OwO:abc490_e": true,
+    "toka0428:abc490_a": true,
+    "toka0428:abc490_b": true,
+    "toka0428:abc490_c": true,
+    "toka0428:abc490_d": true,
+    "toka0428:abc490_e": true,
+    "jet0312:abc490_a": true,
+    "jet0312:abc490_b": true,
+    "jet0312:abc490_c": true
   }
 }
