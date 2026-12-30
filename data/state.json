@@ -1,7 +1,7 @@
 {
   "lastChecked": {
     "caz37OwO": 1798292364,
-    "jet0312": 1798635238,
+    "jet0312": 1798648315,
     "TOMATO10": 1798290406,
     "toka0428": 1798293895
   },
@@ -3200,6 +3200,9 @@
     "jet0312:typical90_bc": true,
     "jet0312:typical90_bi": true,
     "jet0312:awc0233_a": true,
-    "jet0312:awc0233_b": true
+    "jet0312:awc0233_b": true,
+    "jet0312:awc0233_c": true,
+    "jet0312:awc0233_d": true,
+    "jet0312:awc0233_e": true
   }
 }
