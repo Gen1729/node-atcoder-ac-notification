@@ -1,7 +1,7 @@
 {
   "lastChecked": {
     "caz37OwO": 1798292364,
-    "jet0312": 1798567293,
+    "jet0312": 1798635238,
     "TOMATO10": 1798290406,
     "toka0428": 1798293895
   },
@@ -3190,6 +3190,16 @@
     "jet0312:awc0232_a": true,
     "jet0312:awc0232_b": true,
     "jet0312:awc0232_c": true,
-    "jet0312:awc0232_d": true
+    "jet0312:awc0232_d": true,
+    "jet0312:typical90_d": true,
+    "jet0312:typical90_j": true,
+    "jet0312:typical90_v": true,
+    "jet0312:typical90_x": true,
+    "jet0312:typical90_aa": true,
+    "jet0312:typical90_ag": true,
+    "jet0312:typical90_bc": true,
+    "jet0312:typical90_bi": true,
+    "jet0312:awc0233_a": true,
+    "jet0312:awc0233_b": true
   }
 }
