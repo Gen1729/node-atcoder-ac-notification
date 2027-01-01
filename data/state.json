@@ -1,7 +1,7 @@
 {
   "lastChecked": {
-    "caz37OwO": 1798729533,
-    "jet0312": 1798648315,
+    "caz37OwO": 1798794667,
+    "jet0312": 1798809414,
     "TOMATO10": 1798290406,
     "toka0428": 1798773504
   },
@@ -3205,6 +3205,11 @@
     "jet0312:awc0233_d": true,
     "jet0312:awc0233_e": true,
     "caz37OwO:iroha2019_day3_j": true,
-    "toka0428:abc490_f": true
+    "toka0428:abc490_f": true,
+    "caz37OwO:intro_heuristics_b": true,
+    "caz37OwO:intro_heuristics_c": true,
+    "jet0312:awc0234_a": true,
+    "jet0312:awc0234_b": true,
+    "jet0312:awc0234_c": true
   }
 }
